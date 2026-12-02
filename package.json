@@ -1,0 +1,13 @@
+{
+  "name": "hello-control-plane",
+  "version": "1.0.0",
+  "description": "A tiny web app for testing Control Plane onboarding.",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
